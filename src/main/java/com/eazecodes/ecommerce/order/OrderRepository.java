@@ -1,0 +1,1 @@
+package com.eazecodes.ecommerce.order; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface OrderRepository extends JpaRepository<PurchaseOrder,Long>{List<PurchaseOrder> findByUserIdOrderByCreatedAtDesc(Long userId);}

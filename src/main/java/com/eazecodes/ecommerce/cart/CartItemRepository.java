@@ -1,0 +1,1 @@
+package com.eazecodes.ecommerce.cart; import org.springframework.data.jpa.repository.*; import java.util.*; public interface CartItemRepository extends JpaRepository<CartItem,Long>{List<CartItem> findByUserId(Long userId); Optional<CartItem> findByIdAndUserId(Long id,Long userId); void deleteByUserId(Long userId);}

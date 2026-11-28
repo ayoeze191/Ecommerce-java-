@@ -1,0 +1,1 @@
+package com.eazecodes.ecommerce; import org.springframework.web.bind.annotation.*; import java.util.*; @RestController public class IndexController { @GetMapping("/") Map<String,String> index(){return Map.of("name","Ecommerce API","status","running");} }
